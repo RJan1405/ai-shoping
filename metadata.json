@@ -1,0 +1,6 @@
+{
+  "name": "AI Shopping Assistant",
+  "description": "An AI-powered product search aggregator, multi-store comparison engine, price history tracker, analytics dashboard, and intelligent shopping assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
